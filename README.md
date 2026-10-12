@@ -1,29 +1,69 @@
-# Hi, I'm Mahmoud Sweilem 👋
+# Hi, I'm Mahmoud 👋
 
-**Brand & Sales Strategist building data skills** | Cairo, Egypt
+### Brand & Sales Professional | Aspiring Data Engineer
 
-I spent 15+ years in brand management and sales across the beauty industry, Today I'm adding data engineering skills to that business experience through the **Digital Egypt Pioneers Initiative (DEPI)** program, so I can turn raw numbers into decisions that actually grow a brand.
+📍 Cairo, Egypt
 
-## 🧰 What I'm learning and using
+I bring over 15 years of experience in brand management, sales,
+and business development within the beauty industry.
 
-- **Python**
-- **SQL**
-- **Pandas**
+I'm currently expanding my technical skills through the
+Digital Egypt Pioneers Initiative (DEPI), specializing in
+AI & Data Engineering.
 
-## 🎯 What I bring
+My goal is to combine business experience with data-driven
+thinking to help organizations understand performance,
+identify opportunities, and make better decisions.
 
-- Deep understanding of how brands, salons, and sales teams work from the inside
-- Ability to ask the right business questions before touching the data
-- Comfort turning analysis into clear recommendations for non-technical people
+## 🛠️ Technical Skills
+
+- **Python:** Fundamentals completed
+- **NumPy:** Reviewing core concepts
+- **Pandas:** Reviewing data manipulation and analysis
+- **SQL:** Currently learning
+
+## 💼 Business Expertise
+
+- Brand Management
+- Sales Strategy & Business Development
+- Market Expansion
+- Product Portfolio Management
+- Commercial Performance Analysis
+
+## 🎯 Current Learning Goals
+
+- Strengthen Python programming skills
+- Practice numerical computing with NumPy
+- Develop data analysis skills with Pandas
+- Learn SQL for querying and managing data
+- Build practical data analysis projects
 
 ## 🚀 Projects
 
-Projects will be added here as I complete them. Stay tuned.
+I'm currently preparing to collaborate with my DEPI team
+on my first data engineering project.
 
-## 📫 Let's connect
+This section will feature completed projects, including
+their objectives, technologies, implementation steps,
+and key findings.
 
-- LinkedIn:www.linkedin.com/in/mahmoud-abd-esabour-
-- Email: mahmoudjordon.mj@gmail.com
+## 🎓 Education & Professional Development
+
+- **Digital Egypt Pioneers Initiative (DEPI)**
+  - AI & Data Engineering Track
+  - Status: Currently Studying
+
+- **Oracle University**
+  - AI for You: Training and Assessment
+  - Status: Completed — August 2026
+  - Achievement: AI for You: Training and Assessment
+
+## 🤝 Connect With Me
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/mahmoud-abd-esabour/)
+- Email: mahmoudjordon.mi@gmail.com
+
+
 
 <!--
 **mahmoud-jordan-data/mahmoud-jordan-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
