@@ -57,7 +57,7 @@ and key findings.
   - AI for You: Training and Assessment
   - Status: Completed — August 2026
   - Achievement: AI for You: Training and Assessment
-
+- [View Oracle Achievement (PDF)](https://github.com/mahmoud-jordan-data/certifications/blob/main/Oracle_redacted.pdf)
 ## 🤝 Connect With Me
 
 - LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/mahmoud-abd-esabour/)
